@@ -1,0 +1,15 @@
+.Main2{
+    width: 40vw;
+    height: 40vh;
+    background-color: crimson;
+    margin: 0px;
+    border: 5px solid rgb(145, 143, 148);
+    border-radius: 50px;
+    font-size: small;
+    text-align: right;
+}
+.Main2 img{
+    width: 40vw;
+    height: 25vh;
+    border-radius: 30px;
+}
